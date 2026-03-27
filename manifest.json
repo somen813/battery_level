@@ -1,6 +1,6 @@
 {
 	"name": "バッテリー残量",
-	"short_name": "バッテリー通知",
+	"short_name": "バッテリー残量",
 	"background_color": "#000000",
 	"icons": [{
 		 "src": "img/icon.png",
